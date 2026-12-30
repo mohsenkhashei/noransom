@@ -1,0 +1,27 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Browser and computer
+      placeholder: Chrome 144, Windows 11, Intel Iris Xe laptop
+    validations:
+      required: true
+  - type: input
+    id: quality
+    attributes:
+      label: Graphics level and frame rate

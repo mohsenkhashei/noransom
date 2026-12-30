@@ -1,0 +1,32 @@
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Assets: this repository is public, see docs/ASSETS.md
+assets-src/
+public/assets/
+*.blend
+*.blend1
+*.fbx
+*.psd
+*.spp
+*.ztl
+
+# Test output
+playwright-report/
+test-results/
+
+# Editors and systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
